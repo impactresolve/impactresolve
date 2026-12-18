@@ -4,8 +4,6 @@
 
 Connecting finance, enterprise technology, and strategic leadership to drive organizational performance, innovation, and sustainable growth.
 
-[Visit Impact Resolve Website](https://impact-resolve.com)
-
 ---
 
 ## Professional Background
