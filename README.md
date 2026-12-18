@@ -138,7 +138,6 @@ Selected project descriptions, demonstrations, case studies, and professional de
 
 - **Website:** [Impact Resolve](https://impact-resolve.com)
 - **LinkedIn:** [Calvin Smith III](https://linkedin.com/in/calvinsmithiii)
-- **Email:** [calvin.smith@impact-resolve.com](mailto:calvin.smith@impact-resolve.com)
 - **Location:** Greater Philadelphia Area, United States
 - **GitHub:** [Impact Resolve](https://github.com/impactresolve)
 
