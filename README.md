@@ -1,9 +1,10 @@
-
 # Calvin Smith III
 
 ### Operations & Business Transformation Leader
 
 Connecting finance, enterprise technology, and strategic leadership to drive organizational performance, innovation, and sustainable growth.
+
+[Visit Impact Resolve Website](https://impact-resolve.com)
 
 ---
 
@@ -63,6 +64,8 @@ The application is designed to support structured business analysis and the iden
 A digital research and reporting platform examining the relationships between government policy, enterprise activity, financial markets, and global economics.
 
 The platform focuses on connecting economic developments, business activity, and public policy to provide broader context for informed decision-making.
+
+- [Visit The Daily GEM Report Website](https://thedailygemreport.com)
 
 ### Customer Engagement & Automation Platform
 
@@ -135,6 +138,7 @@ Selected project descriptions, demonstrations, case studies, and professional de
 
 ## Connect With Me
 
+- **Website:** [Impact Resolve](https://impact-resolve.com)
 - **LinkedIn:** [Calvin Smith III](https://linkedin.com/in/calvinsmithiii)
 - **Email:** [calvin.smith@impact-resolve.com](mailto:calvin.smith@impact-resolve.com)
 - **Location:** Greater Philadelphia Area, United States
